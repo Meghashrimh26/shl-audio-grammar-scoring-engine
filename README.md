@@ -279,7 +279,7 @@ Open **http://localhost:8501** in your browser
 
 ## Project Structure
 ```
-shl-audio-grammar-scoring-challenge/
+shl-audio-grammar-scoring-engine/
 │
 ├── 📓 grammar_scoring.ipynb      ← Complete solution notebook
 │                                    with documentation and report
@@ -313,8 +313,8 @@ Python 3.8+
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/shl-audio-grammar-scoring-challenge.git
-cd shl-audio-grammar-scoring-challenge
+git clone https://github.com/Meghashrimh26/shl-audio-grammar-scoring-engine.git
+cd shl-audio-grammar-scoring-engine
 ```
 
 ### 2. Install Dependencies
